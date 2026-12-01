@@ -1,0 +1,5 @@
+# CPU에서 검증한 버전: Python 3.12 / torch 2.5.1+cpu.
+# GPU 사용자는 환경에 맞는 PyTorch를 먼저 설치해도 됩니다.
+torch>=2.5,<3
+numpy>=1.24
+Pillow>=9.1
